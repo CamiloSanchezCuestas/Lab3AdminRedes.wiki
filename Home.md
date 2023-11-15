@@ -4,7 +4,7 @@
 
 ## 1. Introducción
 
-Para la segunda práctica de laboratorio del curso de Administración de Redes, al grupo de trabajo se le dio la tarea de realizar el montaje de una topología de red empresarial dada por el docente en Cisco Packet Tracer ya utilizada en la primera práctica de laboratorio del curso, para entre tantos objetivos de la práctica, hacer un repaso de los conceptos relacionados con redes LAN e IPv4 y puntualmente adicionar los conceptos sobre redes LAN-WAN y routing IPv6. Para ello, al grupo de trabajo se le pidió ya dentro de la topología dada, desarrollar un esquema de direccionamiento IPv6 de acuerdo a las necesidades de la red, hacer las configuraciones de los dispositivos, servicios y demás dentro de la topología, entre otros requerimientos que se irán abordando a lo largo del informe de laboratorio. Cabe mencionar que a lo largo de la creación de la topología y la configuración de dispositivos y servicios, el grupo de trabajo se rigió de acuerdo a los pasos a seguir en el procedimiento dado por el profesor, así como el material de estudio e investigación propia para solución de problemas para poder manejar un trabajo organizado y fácil de exponer tanto en el presente informe de laboratorio como en el video expuesto al docente, en donde se responde los ítems y preguntas existentes en el documento entregado por el docente.
+Para la tercera y última práctica de laboratorio del curso de Administración de Redes, al grupo de trabajo se le dio la tarea de realizar el montaje de una topología de red empresarial dada por el docente en Cisco Packet Tracer ya utilizada en las dos prácticas de laboratorio anteriores del curso de Administración de redes, para entre tantos objetivos de la práctica, hacer un repaso de los conceptos relacionados con gestión de redes y seguridad de las mismas, además de revisar las diferentes alternativas para estos conceptos, que buenas prácticas de seguridad se pudieron implementar. Para ello, al grupo de trabajo se le pidió ya dentro de la topología dada, desarrollar un esquema de direccionamiento IPv4 e IPv6 de acuerdo a las necesidades de la red empresarial simulada en Cisco Packet Tracer, hacer las configuraciones de los dispositivos, servicios requeridos, métodos de migración de datos indicados y demás dentro de la topología, entre otros requerimientos que se irán abordando a lo largo del informe de laboratorio. Cabe mencionar que a lo largo de la creación de la topología y la configuración de dispositivos y servicios, el grupo de trabajo se rigió de acuerdo a los pasos a seguir en el procedimiento dado por el profesor, así como el material de estudio e investigación propia para solución de problemas para poder manejar un trabajo organizado y fácil de exponer tanto en el presente informe de laboratorio como en el video expuesto al docente, en donde se responde los ítems y preguntas existentes en el documento entregado por el docente.
 
 ***
 ## 2. Montaje
@@ -228,7 +228,7 @@ Esta configuración permite que los paquetes IPv6 sean encapsulados en paquetes 
 
 El uso de ISATAP en esta implementación es esencial para habilitar la coexistencia de IPv4 e IPv6 y garantizar la conectividad sin problemas de los dispositivos en nuestra red.
 
-### 3.5. Enrutamiento para direcciones ipv6:
+### 3.5. Enrutamiento para direcciones IPv6:
 
 En el contexto de nuestro proyecto, se ha vuelto esencial implementar el enrutamiento IPv6, ya que es necesario direccionar de manera efectiva los paquetes hacia destinos específicos. En particular, en este laboratorio, se nos ha requerido redirigir los paquetes generados tanto en la red de Madrid como en la red de Bogotá hacia nuestros servidores. Este redireccionamiento se hace necesario debido a que los dispositivos en ambas redes requieren acceder a un sitio web alojado en los servidores. Para lograr este enrutamiento IPv6, utilizamos el comando "ipv6 route".
 
@@ -302,6 +302,10 @@ Configuramos enrutamiento EIGRP y EIGRPv6 para garantizar la conectividad en amb
 Establecimos túneles ISATAP para permitir que los paquetes IPv6 atraviesen una red IPv4, facilitando así la comunicación IPv6 en nuestra red.
 
 Utilizamos Access Lists IPv6 para controlar el acceso a los servidores a través de diferentes puertos, permitiendo que algunos dispositivos accedan al puerto 80 y otros al puerto 443.
+
+### 3.8. Gestión de red y seguridad
+
+Para esta nueva práctica de laboratorio, la instrucción dada por el docente en los documentos entregados, 
 
 ***
 ## 4. RESULTADOS Y ANÁLISIS
