@@ -305,7 +305,7 @@ Utilizamos Access Lists IPv6 para controlar el acceso a los servidores a través
 
 ### 3.8. Gestión de red y seguridad
 
-Para esta nueva práctica de laboratorio, la instrucción dada por el docente en los documentos entregados, se hace una configuración con el protocolo SNMP para la vlan Internal en nuestro caso con una dirección ipv6 de 2001:1200:A2:2::/64 para la red de BOG y para la red ESP 2001:1200:B2:2::/64, para estas dos redes la configuración de hace en sus respectivos routers ( R1_BOG) Y (R2_ESP), a continuacion vamos a explicar que se hizo en cada red:
+Para esta nueva práctica de laboratorio, la instrucción dada por el docente en los documentos entregados consiste en que adoptando la topología de red del laboratorio pasado, puntualmente se modifica su previo montaje y configuración, esto significando la adición de los nuevos elementos mencionados al comienzo del informe. Para esto se hace una configuración con el protocolo SNMP para la vlan Internal en nuestro caso con una dirección ipv6 de 2001:1200:A2:2::/64 para la red de BOG y para la red ESP 2001:1200:B2:2::/64, para estas dos redes la configuración de hace en sus respectivos routers ( R1_BOG) Y (R2_ESP), a continuación vamos a explicar que se hizo en cada red:
 
 #### Configuración SNMP en R1_BOG (VLAN Internal):
 
