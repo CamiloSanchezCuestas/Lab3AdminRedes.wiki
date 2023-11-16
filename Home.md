@@ -336,7 +336,8 @@ La configuración de la VPN, en un escenario empresarial, permitiría que las In
 
 ### 5.1 Pregunta 1
 
-Durante el desarrollo del documento se han presentado las validación correspondientes para el funcionamiento de la red empresarial
+Durante el desarrollo del documento se han presentado las validaciones correspondientes para el funcionamiento de la red empresarial.
+
 ### 5.2 Pregunta 2
 
 Para revisar el flujo de ambos computadores por los puertos 80 y 443 hacia un servicio web usamos la página web alojada en los servidores de la Zona Desmilitarizada DMZ. El PC1 esta configurado para solo acceder al servidor web por el puerto 80, usando el protocolo http, gracias al Access List configurado en el router R1_BOG. Del mismo modo, el PC6 solo puede acceder a la página web por el puerto 443 usando el protocolo https, esto tambien debido al Access List.
