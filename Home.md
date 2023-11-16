@@ -347,7 +347,11 @@ Con el objetivo de mejorar la privacidad y la seguridad en la comunicación entr
 La configuración de la VPN, en un escenario empresarial, permitiría que las Intranets se comuniquen de manera segura, mitigando así la posibilidad de interceptación no autorizada de datos confidenciales durante su travesía por la red. La implementación de esta capa adicional de seguridad fortalecería la integridad y confidencialidad de la comunicación entre las redes, contribuyendo a un entorno empresarial más protegido y resistente ante posibles amenazas.
 
 ## 4. Paradigma de redes definidas por software
- 
+
+### 4.1. Marco teórico
+
+### 4.2. Simulación red empresarial en Mininet
+
 ***
 ## 5. Resultados y análisis
 
