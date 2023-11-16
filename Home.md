@@ -307,7 +307,7 @@ Utilizamos Access Lists IPv6 para controlar el acceso a los servidores a través
 
 Para esta nueva práctica de laboratorio, la instrucción dada por el docente en los documentos entregados, se hace una configuración con el protocolo SNMP para la vlan Internal en nuestro caso con una dirección ipv6 de 2001:1200:A2:2::/64 para la red de BOG y para la red ESP 2001:1200:B2:2::/64, para estas dos redes la configuración de hace en sus respectivos routers ( R1_BOG) Y (R2_ESP), a continuacion vamos a explicar que se hizo en cada red:
 
-##Configuración SNMP en R1_BOG (VLAN Internal):
+### Configuración SNMP en R1_BOG (VLAN Internal):
 
 En el contexto de nuestra infraestructura de red, la implementación del Protocolo Simple de Administración de Red (SNMP) en el router R1_BOG reviste una importancia significativa para facilitar la gestión y supervisión de la red interna, específicamente de la VLAN Internal. SNMP proporciona un marco estándar para el monitoreo y la administración de dispositivos de red, permitiendo la obtención de información crucial sobre el rendimiento y el estado de los dispositivos.
 
@@ -315,7 +315,7 @@ Para mejorar la seguridad y restringir el acceso SNMP únicamente a la VLAN Inte
 
 Adicionalmente, se ha implementado una lista de acceso (ACL) en el router R1_BOG para denegar el acceso SNMP desde otras VLANs. Esta lista de acceso permite controlar las direcciones IP desde las cuales se puede acceder al SNMP en el router. La configuración de la ACL incluye las direcciones IP de los dispositivos de la VLAN Internal permitidos y deniega el acceso desde otras direcciones IP, cumpliendo así con la restricción de que solo los PCs de la red interna deben gestionar su respectiva Intranet utilizando SNMP.
 
-##Configuración SNMP en R2_ESP (VLAN Internal):
+### Configuración SNMP en R2_ESP (VLAN Internal):
 
 En el caso del router R2_ESP, la VLAN Internal con la dirección IPv6 2001:1200:b2:2::/64 también ha sido habilitada para SNMP, siguiendo un enfoque similar al implementado en R1_BOG. La comunidad SNMP se ha configurado con permisos de solo lectura (RO) para garantizar operaciones de consulta sin la capacidad de realizar modificaciones en la configuración del dispositivo.
 
@@ -323,7 +323,7 @@ Al igual que en R1_BOG, se ha establecido una lista de acceso (ACL) en R2_ESP pa
 
 Esta configuración de SNMP en ambos routers se ha diseñado meticulosamente para mejorar la seguridad y garantizar que solo los dispositivos autorizados tengan acceso a la gestión SNMP, contribuyendo así a un entorno de red más seguro y eficiente. 
 
-##Comunicación Segura entre Intranets:
+### Comunicación Segura entre Intranets:
 
 Con el objetivo de mejorar la privacidad y la seguridad en la comunicación entre las Intranets de las VLANs Internal de R1_BOG y R2_ESP, se podría implementar una red privada virtual (VPN). Este enfoque utiliza el protocolo IPsec para establecer un túnel seguro, a través del cual los datos pueden ser transmitidos de manera cifrada entre los routers.
 
