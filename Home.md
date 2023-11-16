@@ -338,7 +338,8 @@ Esta configuración de SNMP en ambos routers se ha diseñado meticulosamente par
 
 Posteriormente se valida en la imagen de abajo que el protocolo SNMP queda configurado en la simulación.
  
-![FOTO 3](https://github.com/CamiloSanchezCuestas/Lab3AdminRedes/blob/d2dce914af20367fdf7196957ec83242151bb329/3.jpeg)
+![FOTO 4](https://github.com/CamiloSanchezCuestas/Lab3AdminRedes/blob/4fdd4bf161d9a19153d3b449eaa8e40a06426ba3/Validaci%C3%B3n.jpeg)
+
 #### 3.8.3. Comunicación Segura entre Intranets:
 
 Con el objetivo de mejorar la privacidad y la seguridad en la comunicación entre las Intranets de las VLANs Internal de R1_BOG y R2_ESP, se podría implementar una red privada virtual (VPN). Este enfoque utiliza el protocolo IPsec para establecer un túnel seguro, a través del cual los datos pueden ser transmitidos de manera cifrada entre los routers.
@@ -382,3 +383,14 @@ En conclusión, el grupo de trabajo considera que la presente práctica de labor
 
 [3] José Leal. Configuración SNMP - Packet Tracer. (12 de mayo de 2020). Accedido el 16 de noviembre de 2023. [Video en línea]. Disponible: https://www.youtube.com/watch?v=xiBbMZPZjmQ
 
+[4] “SNMP Configuration Guide - Configuring SNMP Support [Cisco ASR 1000 Series Aggregation Services Routers]”. Cisco. Accedido el 16 de noviembre de 2023. [En línea]. Disponible: https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/configuration/xe-16/snmp-xe-16-book/nm-snmp-cfg-snmp-support.html
+
+[5] “Installing POX — POX Manual Current documentation”. Site not found · GitHub Pages. Accedido el 16 de noviembre de 2023. [En línea]. Disponible: https://noxrepo.github.io/pox-doc/html/#openflow-in-pox
+
+[6] “GitHub - scc365/tutorial-mininet: Tutorial project for getting started with Mininet”. GitHub. Accedido el 16 de noviembre de 2023. [En línea]. Disponible: https://github.com/scc365/tutorial-mininet
+
+[7] “Project 2: Link and Network with SDN”. courses.cs.washington.edu. Accedido el 16 de noviembre de 2023. [En línea]. Disponible: https://courses.cs.washington.edu/courses/csep561/22sp/projects/project2/
+
+[8] “Project 1: Mininet and an Intro to SDN”. courses.cs.washington.edu. Accedido el 16 de noviembre de 2023. [En línea]. Disponible: https://courses.cs.washington.edu/courses/csep561/22sp/projects/project1/
+
+[9] “Create a Learning Switch”. GitHub. Accedido el 16 de noviembre de 2023. [En línea]. Disponible: https://github.com/mininet/openflow-tutorial/wiki/Create-a-Learning-Switch#Controller_Choice_POX_Python
