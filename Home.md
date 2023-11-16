@@ -321,7 +321,21 @@ En el caso del router R2_ESP, la VLAN Internal con la dirección IPv6 2001:1200:
 
 Al igual que en R1_BOG, se ha establecido una lista de acceso (ACL) en R2_ESP para controlar el acceso SNMP desde direcciones IP específicas. Esto asegura que solo los dispositivos de la VLAN Internal tengan permitido el acceso SNMP al router, cumpliendo con la restricción de que únicamente los PCs de la red interna deben gestionar sus respectivas Intranets utilizando SNMP.
 
-Esta configuración de SNMP en ambos routers se ha diseñado meticulosamente para mejorar la seguridad y garantizar que solo los dispositivos autorizados tengan acceso a la gestión SNMP, contribuyendo así a un entorno de red más seguro y eficiente. 
+A continuación se muestra un ejemplo de como se configuro SNMP en la red de ESP:
+
+1. se crea el protocolo SNMP con nombre Internalsnmp y con permiso de Read Only (RO)
+![FOTO 1](https://github.com/CamiloSanchezCuestas/PrimerLab/blob/a928f9a54c09ecc0d3cdc222092ec503c2e7a5e4/IMG2salaredes.jpg)
+
+2. Se crea el access list para la red que queremos dejar que acceda por el protocolo SNMP:
+
+![FOTO 2](https://github.com/CamiloSanchezCuestas/PrimerLab/blob/a928f9a54c09ecc0d3cdc222092ec503c2e7a5e4/IMG2salaredes.jpg)
+
+3. Se une el access list con el protocolo SNMP para su funcionamiento con la siguiente linea:
+
+![FOTO 3](https://github.com/CamiloSanchezCuestas/PrimerLab/blob/a928f9a54c09ecc0d3cdc222092ec503c2e7a5e4/IMG2salaredes.jpg)
+
+Esta configuración de SNMP en ambos routers se ha diseñado meticulosamente para mejorar la seguridad y garantizar que solo los dispositivos autorizados tengan acceso a la gestión SNMP, contribuyendo así a un entorno de red más seguro y eficiente.
+ 
 
 #### 3.8.3. Comunicación Segura entre Intranets:
 
