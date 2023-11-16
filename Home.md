@@ -332,7 +332,7 @@ A continuación se muestra un ejemplo de como se configuro SNMP en la red de ESP
 
 3. Se une el access list con el protocolo SNMP para su funcionamiento con la siguiente linea:
 
-![FOTO 3](https://github.com/CamiloSanchezCuestas/PrimerLab/blob/a928f9a54c09ecc0d3cdc222092ec503c2e7a5e4/IMG2salaredes.jpg)
+![FOTO 3](https://github.com/CamiloSanchezCuestas/Lab3AdminRedes/blob/d2dce914af20367fdf7196957ec83242151bb329/3.jpeg)
 
 Esta configuración de SNMP en ambos routers se ha diseñado meticulosamente para mejorar la seguridad y garantizar que solo los dispositivos autorizados tengan acceso a la gestión SNMP, contribuyendo así a un entorno de red más seguro y eficiente.
  
