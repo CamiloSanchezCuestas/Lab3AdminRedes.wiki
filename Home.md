@@ -336,12 +336,15 @@ La configuración de la VPN, en un escenario empresarial, permitiría que las In
 
 ### 5.1 Pregunta 1
 
-
+Durante el desarrollo del documento se han presentado las validación correspondientes para el funcionamiento de la red empresarial
 ### 5.2 Pregunta 2
 
+Para revisar el flujo de ambos computadores por los puertos 80 y 443 hacia un servicio web usamos la página web alojada en los servidores de la Zona Desmilitarizada DMZ. El PC1 esta configurado para solo acceder al servidor web por el puerto 80, usando el protocolo http, gracias al Access List configurado en el router R1_BOG. Del mismo modo, el PC6 solo puede acceder a la página web por el puerto 443 usando el protocolo https, esto tambien debido al Access List.
 
 ### 5.3 Pregunta 3
+El flujo bidireccional de mensajes SNMP entre los dispositivos gestionados de las diferentes Intranets se desencadena mediante las capacidades "get" y "set" sobre variables de la Base de Información de Gestión (MIB). La implementación de SNMP permite que los dispositivos de gestión realicen solicitudes "get" para obtener información específica de los dispositivos gestionados y solicitudes "set" para modificar configuraciones. Este intercambio de mensajes es vital para la supervisión y gestión efectiva de la red, ya que proporciona a los administradores la capacidad de recopilar datos en tiempo real y ajustar parámetros de configuración según sea necesario.
 
+La justificación de este análisis se respalda en la configuración previamente establecida en Cisco Packet Tracer. Mediante capturas y filtros de paquetes dentro del simulador, se puede evidenciar la interacción entre los dispositivos gestionados y los de gestión a través de mensajes SNMP. La visualización detallada de estos mensajes, capturados en tiempo real, permite verificar la efectividad de las solicitudes "get" y "set" sobre variables específicas de la MIB. Estas capturas no solo validan la configuración SNMP implementada en la red, sino que también facilitan la identificación de posibles problemas y la optimización continua del rendimiento de la red.
 
 ***
 ## 6. Retos y Recomendaciones del grupo de trabajo
