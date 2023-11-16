@@ -305,22 +305,41 @@ Utilizamos Access Lists IPv6 para controlar el acceso a los servidores a través
 
 ### 3.8. Gestión de red y seguridad
 
-Para esta nueva práctica de laboratorio, la instrucción dada por el docente en los documentos entregados, 
+Para esta nueva práctica de laboratorio, la instrucción dada por el docente en los documentos entregados, se hace una configuración con el protocolo SNMP para la vlan Internal en nuestro caso con una dirección ipv6 de 2001:1200:A2:2::/64 para la red de BOG y para la red ESP 2001:1200:B2:2::/64, para estas dos redes la configuración de hace en sus respectivos routers ( R1_BOG) Y (R2_ESP), a continuacion vamos a explicar que se hizo en cada red:
 
+#Configuración SNMP en R1_BOG (VLAN Internal):
+
+En el contexto de nuestra infraestructura de red, la implementación del Protocolo Simple de Administración de Red (SNMP) en el router R1_BOG reviste una importancia significativa para facilitar la gestión y supervisión de la red interna, específicamente de la VLAN Internal. SNMP proporciona un marco estándar para el monitoreo y la administración de dispositivos de red, permitiendo la obtención de información crucial sobre el rendimiento y el estado de los dispositivos.
+
+Para mejorar la seguridad y restringir el acceso SNMP únicamente a la VLAN Internal, se ha configurado una comunidad SNMP con permisos de solo lectura (RO). Esto significa que los dispositivos que utilizan esta comunidad pueden realizar operaciones de lectura, como consultar información, pero no tienen la capacidad de realizar cambios en la configuración del dispositivo. La comunidad SNMP se ha nombrado de manera descriptiva, utilizando un nombre como "internalAccess" para reflejar su función específica.
+
+Adicionalmente, se ha implementado una lista de acceso (ACL) en el router R1_BOG para denegar el acceso SNMP desde otras VLANs. Esta lista de acceso permite controlar las direcciones IP desde las cuales se puede acceder al SNMP en el router. La configuración de la ACL incluye las direcciones IP de los dispositivos de la VLAN Internal permitidos y deniega el acceso desde otras direcciones IP, cumpliendo así con la restricción de que solo los PCs de la red interna deben gestionar su respectiva Intranet utilizando SNMP.
+
+#Configuración SNMP en R2_ESP (VLAN Internal):
+
+En el caso del router R2_ESP, la VLAN Internal con la dirección IPv6 2001:1200:b2:2::/64 también ha sido habilitada para SNMP, siguiendo un enfoque similar al implementado en R1_BOG. La comunidad SNMP se ha configurado con permisos de solo lectura (RO) para garantizar operaciones de consulta sin la capacidad de realizar modificaciones en la configuración del dispositivo.
+
+Al igual que en R1_BOG, se ha establecido una lista de acceso (ACL) en R2_ESP para controlar el acceso SNMP desde direcciones IP específicas. Esto asegura que solo los dispositivos de la VLAN Internal tengan permitido el acceso SNMP al router, cumpliendo con la restricción de que únicamente los PCs de la red interna deben gestionar sus respectivas Intranets utilizando SNMP.
+
+Esta configuración de SNMP en ambos routers se ha diseñado meticulosamente para mejorar la seguridad y garantizar que solo los dispositivos autorizados tengan acceso a la gestión SNMP, contribuyendo así a un entorno de red más seguro y eficiente. 
+
+#Comunicación Segura entre Intranets:
+
+Con el objetivo de mejorar la privacidad y la seguridad en la comunicación entre las Intranets de las VLANs Internal de R1_BOG y R2_ESP, se podría implementar una red privada virtual (VPN). Este enfoque utiliza el protocolo IPsec para establecer un túnel seguro, a través del cual los datos pueden ser transmitidos de manera cifrada entre los routers.
+
+La configuración de la VPN, en un escenario empresarial, permitiría que las Intranets se comuniquen de manera segura, mitigando así la posibilidad de interceptación no autorizada de datos confidenciales durante su travesía por la red. La implementación de esta capa adicional de seguridad fortalecería la integridad y confidencialidad de la comunicación entre las redes, contribuyendo a un entorno empresarial más protegido y resistente ante posibles amenazas.
+ 
 ***
 ## 4. RESULTADOS Y ANÁLISIS
 
 ### 4.1 Pregunta 1
-La pregunta se responde en la sección de "Configuración y Verificación" de esta Wiki.
+
 
 ### 4.2 Pregunta 2
-Todas las herramientas para el óptimo funcionamiento de la red empresarial están explicadas a detalle en la sección de "Configuración y Verificación" de esta Wiki.
+
 
 ### 4.3 Pregunta 3
-Ambos routers se configuran con IPv6 e IPv4 para el uso apropiado del protocolo de Tunneling para comunicarse entre ellos, encapsulando los paquetes IPv6 dentro de un paquete IPv4 para que pueda circular por la red de Internet. Los dos routers tienen configurados el protocolo EIGRP para escoger la mejor ruta por donde enviar los paquetes; este protocolo usa Distance Vector para calcular la ruta optima entre el inicio y el destino, sin necesidad de conocer la topología entera del sistema, sino unicamente a sus vecinos directos.
 
-### 4.4 Pregunta 4
-Para revisar el flujo de ambos computadores por los puertos 80 y 443 hacia un servicio web usamos la página web alojada en los servidores de la Zona Desmilitarizada DMZ. El PC1 esta configurado para solo acceder al servidor web por el puerto 80, usando el protocolo http, gracias al Access List configurado en el router R1_BOG. Del mismo modo, el PC6 solo puede acceder a la página web por el puerto 443 usando el protocolo https, esto tambien debido al Access List. 
 
 
 
