@@ -335,8 +335,10 @@ A continuación se muestra un ejemplo de como se configuro SNMP en la red de ESP
 ![FOTO 3](https://github.com/CamiloSanchezCuestas/Lab3AdminRedes/blob/d2dce914af20367fdf7196957ec83242151bb329/3.jpeg)
 
 Esta configuración de SNMP en ambos routers se ha diseñado meticulosamente para mejorar la seguridad y garantizar que solo los dispositivos autorizados tengan acceso a la gestión SNMP, contribuyendo así a un entorno de red más seguro y eficiente.
- 
 
+Posteriormente se valida en la imagen de abajo que el protocolo SNMP queda configurado en la simulación.
+ 
+![FOTO 3](https://github.com/CamiloSanchezCuestas/Lab3AdminRedes/blob/d2dce914af20367fdf7196957ec83242151bb329/3.jpeg)
 #### 3.8.3. Comunicación Segura entre Intranets:
 
 Con el objetivo de mejorar la privacidad y la seguridad en la comunicación entre las Intranets de las VLANs Internal de R1_BOG y R2_ESP, se podría implementar una red privada virtual (VPN). Este enfoque utiliza el protocolo IPsec para establecer un túnel seguro, a través del cual los datos pueden ser transmitidos de manera cifrada entre los routers.
