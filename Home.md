@@ -340,9 +340,10 @@ Durante el desarrollo del documento se han presentado las validaciones correspon
 
 ### 5.2 Pregunta 2
 
-Para revisar el flujo de ambos computadores por los puertos 80 y 443 hacia un servicio web usamos la página web alojada en los servidores de la Zona Desmilitarizada DMZ. El PC1 esta configurado para solo acceder al servidor web por el puerto 80, usando el protocolo http, gracias al Access List configurado en el router R1_BOG. Del mismo modo, el PC6 solo puede acceder a la página web por el puerto 443 usando el protocolo https, esto tambien debido al Access List.
+Para revisar el flujo de ambos computadores por los puertos 80 y 443 hacia un servicio web usamos la página web alojada en los servidores de la Zona Desmilitarizada DMZ. El PC1 esta configurado para solo acceder al servidor web por el puerto 80, usando el protocolo http, gracias al Access List configurado en el router R1_BOG. Del mismo modo, el PC6 solo puede acceder a la página web por el puerto 443 usando el protocolo https, esto también debido al Access List.
 
 ### 5.3 Pregunta 3
+
 El flujo bidireccional de mensajes SNMP entre los dispositivos gestionados de las diferentes Intranets se desencadena mediante las capacidades "get" y "set" sobre variables de la Base de Información de Gestión (MIB). La implementación de SNMP permite que los dispositivos de gestión realicen solicitudes "get" para obtener información específica de los dispositivos gestionados y solicitudes "set" para modificar configuraciones. Este intercambio de mensajes es vital para la supervisión y gestión efectiva de la red, ya que proporciona a los administradores la capacidad de recopilar datos en tiempo real y ajustar parámetros de configuración según sea necesario.
 
 La justificación de este análisis se respalda en la configuración previamente establecida en Cisco Packet Tracer. Mediante capturas y filtros de paquetes dentro del simulador, se puede evidenciar la interacción entre los dispositivos gestionados y los de gestión a través de mensajes SNMP. La visualización detallada de estos mensajes, capturados en tiempo real, permite verificar la efectividad de las solicitudes "get" y "set" sobre variables específicas de la MIB. Estas capturas no solo validan la configuración SNMP implementada en la red, sino que también facilitan la identificación de posibles problemas y la optimización continua del rendimiento de la red.
@@ -359,33 +360,9 @@ En conclusión, el grupo de trabajo considera que la presente práctica de labor
 
 ## 8. Referencias
 
-[1] Cisco (2014). Packet Tracer: configuración de ACL estándar [Online]. Available:  https://www.sapalomera.cat/moodlecf/RS/2/course/files/9.2.1.10%20Packet%20Tracer%20Configuring%20Standard%20ACLs%20Instructions.pdf
+[1] Figuerola, N. (2013). SDN–Redes definidas por Software. Recuperado de https://d1wqtxts1xzle7. cloudfront. net/35217763/SDN. pdf, 1413880566.
 
-[2] Polar91 (27/09/2017). Configure Multilayer Switch on Packet Tracer [Online]. Available: https://polar91.wordpress.com/2017/09/27/configure-multilayer-switch-on-packet-tracer/
+[2] Tech Riders -España-. Configuración de ACL en IPv6. (27 de junio de 2016). Accedido el 16 de noviembre de 2023. [Video en línea]. Disponible: https://www.youtube.com/watch?v=LkW7y-BEB0Q
 
-[3] "Small-medium-sized Enterprise Network", class notes for INFORM 275504-1, Departamento de Ingeniería, Universidad de la Sabana, 2023-2.
-
-[4] El Profe Tech (27/03/2023) Configurar SERVIDOR DNS Y WEB EN PACKET TRACER | Configurar servidor dns y http packet tracer [Online]. Available: https://www.youtube.com/watch?v=GKQszQ4ZGwY
-
-[5] Sal Rodriguez (07/02/2020) Crear Red con 3 router en Packet tracer [Online]. Available: https://youtu.be/v6Eo3e8pX38
-
-[6] El Profe Tech (31/08/2022) Configurar dos redes LAN (Dos ciudades) | Configuración Red WAN Packet Tracer [Online]. Available: https://youtu.be/M9LDWjAAqgk
-
-[7] Alvaro Rugama (19/07/2015) VLAN + DHCP [Online]. Available: https://www.youtube.com/watch?v=lAgDtUKnbf0
-
-[8] JLSOFTWARE (25/02/2021) Dhcp y Vlans Ipv4 en Switch multicapa | 2021 Cisco Packet Tracer [Online]. Available: https://www.youtube.com/watch?v=13ksikxagQw
-
-[9] Antonio Herrerías (23/02/2015) Configuración de 4 Teléfonos IP de Cisco - Simulación de Packet Tracer [Online]. Available: https://www.youtube.com/watch?v=9CRiZS4l8wg
-
-[10] Netics (18/09/2015) Enrutamiento Estático IPv6 – Cisco Packet Tracer [Online]. Available: https://youtu.be/1UWjNdVv_xc?si=eFB27iKFbgIVpi2C
-
-[11] Tito Hidalgo (14/06/2020) Crear Un Pool DHCPv6 [Online]. Available: https://youtu.be/8oD0paRcovY?si=2lyz0QKW27huBJX0
-
-[12] Ricardo Guevara (19/06/2020) Práctica Con IPv6 En Cisco Packet [Online]. Available: https://youtu.be/hvrEzmHP8Zk?si=3Sghy4JDtSdwp7jF
-
-[13] Man’s IT Lab (27/08/2022) How To Setup DHCPv6 Server From Start To Finish [Online]. Available: https://youtu.be/y7qOOrx4Skg?si=8V9vqencmgezzxdS
-
-[14] Miguelangel Medina (12/06/2023) Configurar Server DHCP En IPv6 Con Estado (Stateful) Y Sin Estado (Stateless) [Online]. Available: https://youtu.be/0d5YsSAKIxg?si=ETFAlP-SZmUT5G9t
-
-[15] Tech Riders -España- (06/02/2019) Configuración IPv6 Packet Tracer [Online]. Available: https://youtu.be/K9GgC5EX2io?si=3ez9ZGCC-RZPu0p0
+[3] José Leal. Configuración SNMP - Packet Tracer. (12 de mayo de 2020). Accedido el 16 de noviembre de 2023. [Video en línea]. Disponible: https://www.youtube.com/watch?v=xiBbMZPZjmQ
 
