@@ -324,7 +324,7 @@ Al igual que en R1_BOG, se ha establecido una lista de acceso (ACL) en R2_ESP pa
 A continuación se muestra un ejemplo de como se configuro SNMP en la red de ESP:
 
 1. se crea el protocolo SNMP con nombre Internalsnmp y con permiso de Read Only (RO)
-![FOTO 1](https://github.com/CamiloSanchezCuestas/PrimerLab/blob/a928f9a54c09ecc0d3cdc222092ec503c2e7a5e4/IMG2salaredes.jpg)
+![FOTO 1](https://github.com/CamiloSanchezCuestas/Lab3AdminRedes/blob/d2dce914af20367fdf7196957ec83242151bb329/1.jpeg)
 
 2. Se crea el access list para la red que queremos dejar que acceda por el protocolo SNMP:
 
