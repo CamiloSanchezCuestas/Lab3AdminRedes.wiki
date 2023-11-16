@@ -408,3 +408,5 @@ En conclusión, el grupo de trabajo considera que la presente práctica de labor
 [8] “Project 1: Mininet and an Intro to SDN”. courses.cs.washington.edu. Accedido el 16 de noviembre de 2023. [En línea]. Disponible: https://courses.cs.washington.edu/courses/csep561/22sp/projects/project1/
 
 [9] “Create a Learning Switch”. GitHub. Accedido el 16 de noviembre de 2023. [En línea]. Disponible: https://github.com/mininet/openflow-tutorial/wiki/Create-a-Learning-Switch#Controller_Choice_POX_Python
+
+[10] “What is Software-Defined Networking (SDN)? | VMware Glossary”. VMware. Accedido el 16 de noviembre de 2023. [En línea]. Disponible: https://www.vmware.com/es/topics/glossary/content/software-defined-networking.html
