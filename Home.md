@@ -307,7 +307,7 @@ Utilizamos Access Lists IPv6 para controlar el acceso a los servidores a través
 
 Para esta nueva práctica de laboratorio, la instrucción dada por el docente en los documentos entregados consiste en que adoptando la topología de red del laboratorio pasado, puntualmente se modifica su previo montaje y configuración, esto significando la adición de los nuevos elementos mencionados al comienzo del informe. Para esto se hace una configuración con el protocolo SNMP para la vlan Internal en nuestro caso con una dirección ipv6 de 2001:1200:A2:2::/64 para la red de BOG y para la red ESP 2001:1200:B2:2::/64, para estas dos redes la configuración de hace en sus respectivos routers ( R1_BOG) Y (R2_ESP), a continuación vamos a explicar que se hizo en cada red:
 
-#### Configuración SNMP en R1_BOG (VLAN Internal):
+#### 3.8.1. Configuración SNMP en R1_BOG (VLAN Internal):
 
 En el contexto de nuestra infraestructura de red, la implementación del Protocolo Simple de Administración de Red (SNMP) en el router R1_BOG reviste una importancia significativa para facilitar la gestión y supervisión de la red interna, específicamente de la VLAN Internal. SNMP proporciona un marco estándar para el monitoreo y la administración de dispositivos de red, permitiendo la obtención de información crucial sobre el rendimiento y el estado de los dispositivos.
 
@@ -315,7 +315,7 @@ Para mejorar la seguridad y restringir el acceso SNMP únicamente a la VLAN Inte
 
 Adicionalmente, se ha implementado una lista de acceso (ACL) en el router R1_BOG para denegar el acceso SNMP desde otras VLANs. Esta lista de acceso permite controlar las direcciones IP desde las cuales se puede acceder al SNMP en el router. La configuración de la ACL incluye las direcciones IP de los dispositivos de la VLAN Internal permitidos y deniega el acceso desde otras direcciones IP, cumpliendo así con la restricción de que solo los PCs de la red interna deben gestionar su respectiva Intranet utilizando SNMP.
 
-#### Configuración SNMP en R2_ESP (VLAN Internal):
+#### 3.8.2. Configuración SNMP en R2_ESP (VLAN Internal):
 
 En el caso del router R2_ESP, la VLAN Internal con la dirección IPv6 2001:1200:b2:2::/64 también ha sido habilitada para SNMP, siguiendo un enfoque similar al implementado en R1_BOG. La comunidad SNMP se ha configurado con permisos de solo lectura (RO) para garantizar operaciones de consulta sin la capacidad de realizar modificaciones en la configuración del dispositivo.
 
@@ -323,45 +323,37 @@ Al igual que en R1_BOG, se ha establecido una lista de acceso (ACL) en R2_ESP pa
 
 Esta configuración de SNMP en ambos routers se ha diseñado meticulosamente para mejorar la seguridad y garantizar que solo los dispositivos autorizados tengan acceso a la gestión SNMP, contribuyendo así a un entorno de red más seguro y eficiente. 
 
-#### Comunicación Segura entre Intranets:
+#### 3.8.3. Comunicación Segura entre Intranets:
 
 Con el objetivo de mejorar la privacidad y la seguridad en la comunicación entre las Intranets de las VLANs Internal de R1_BOG y R2_ESP, se podría implementar una red privada virtual (VPN). Este enfoque utiliza el protocolo IPsec para establecer un túnel seguro, a través del cual los datos pueden ser transmitidos de manera cifrada entre los routers.
 
 La configuración de la VPN, en un escenario empresarial, permitiría que las Intranets se comuniquen de manera segura, mitigando así la posibilidad de interceptación no autorizada de datos confidenciales durante su travesía por la red. La implementación de esta capa adicional de seguridad fortalecería la integridad y confidencialidad de la comunicación entre las redes, contribuyendo a un entorno empresarial más protegido y resistente ante posibles amenazas.
+
+## 4. Paradigma de redes definidas por software
  
 ***
-## 4. RESULTADOS Y ANÁLISIS
+## 5. Resultados y análisis
 
-### 4.1 Pregunta 1
-
-
-### 4.2 Pregunta 2
+### 5.1 Pregunta 1
 
 
-### 4.3 Pregunta 3
+### 5.2 Pregunta 2
+
+
+### 5.3 Pregunta 3
 
 
 ***
-## 5. Retos y Recomendaciones del grupo de trabajo
+## 6. Retos y Recomendaciones del grupo de trabajo
 
-Al ser este nuestro segundo laboratorio, los problemas que se presentaron fueron mas escasos y afectaron menos el progreso de nuestro equipo. Sin embargo, pese a mucha investigación y apoyo como equipo, hubieron desafios dentro del laboratorio que nos frenaron bastante. Dichos retos serán expuestos a continuación, así como nuestros esfuerzos por afrontar cada uno de estos:
-
-Sin duda alguna el mayor hincapié encontrado durante el desarrollo fue con el proceso de Tunneling para conectar las redes de Madrid y Bogota a traves de la red de internet. Éste se nos dificultó gracias a que no teníamos información suficiente de los routers que habia que conectar, R1_BOG y R2_ESP, y además tuvimos errores en la implementación, saltándonos comandos como 'tunnel destination', que atrasaron mucho el proceso de configuración y nos obligaron a reiniciar el proceso repetidas veces.
-
-La configuración del Access List de ISP_BOG también nos costó trabajo debido a que el proceso difiere ligeramente para redes IPv6, aunque al final se logró configurar sin mayor problema después de un poco de investigación.
-
-Por último, al ser un sistema más reciente, la busqueda de información referente a rede IPv6 fue bastante ardua. Hay muy pocos puntos de referencia para hacer configuraciones de Access List o EIGRP para estos tipos de redes dado que son menos comunes. Esto tambien pueda deberse a una falta de conocimiento de investigación eficiente por parte de nuestro equipo.
-Durante la configuración de la red, nos encontramos con algunos retos que demandaron atención detallada. La implementación precisa de SNMP para restringir el acceso exclusivamente a la VLAN Internal fue un proceso que requirió cuidado y comprensión de los requisitos de seguridad. Asegurar que solo los dispositivos de esta VLAN tuvieran acceso a la gestión SNMP implicó ajustes finos en las comunidades SNMP y la aplicación de listas de acceso (ACLs).
-
-La introducción de una VPN para establecer una comunicación segura entre las Intranets también presentó sus propios desafíos. Configurar correctamente los parámetros de IPsec y gestionar claves compartidas demandó una atención especial para garantizar la confidencialidad y la integridad de los datos. La interoperabilidad entre los dispositivos y la prevención de posibles conflictos de configuración fueron aspectos clave a tener en cuenta.
 ***
-## 6. Conclusiones
+## 7. Conclusiones
 
 En conclusión, el grupo de trabajo considera que la presente práctica de laboratorio fue un éxito. De forma sintetizada, se puede afirmar que se satisfacen las necesidades de la topología de red, así como existe una correcta comunicación entre los múltiples dispositivos de la topología y sin retardos en estas mismas. Al momento de presentar problemas en el transcurso de la práctica de laboratorio el grupo fue capaz de revisar, investigar y dar solución a dichos obstáculos y llegar al resultado final de la práctica. Por otro lado, se le pudo dar respuesta a las preguntas planteadas por el docente dentro del documento dado al grupo de trabajo. Se pudo realizar la topología presente en el documento y construir las redes WAN y LAN requeridas utilizando IPv6 con subneteo DHCP. De la misma forma, se pudo configurar los servicios de Tunneling, ACL y EIGRPv6 dentro de las redes LAN dadas, así como el servicio HTTP y DNS para contenidos WEB; el cual posteriormente permitió al grupo de trabajo realizar una simulación y de ella analizar el flujo de datos del servicio HTTP y HTTPs por toda la red empresarial.
 
 ***
 
-## 7. Referencias
+## 8. Referencias
 
 [1] Cisco (2014). Packet Tracer: configuración de ACL estándar [Online]. Available:  https://www.sapalomera.cat/moodlecf/RS/2/course/files/9.2.1.10%20Packet%20Tracer%20Configuring%20Standard%20ACLs%20Instructions.pdf
 
