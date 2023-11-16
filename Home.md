@@ -368,6 +368,12 @@ La justificación de este análisis se respalda en la configuración previamente
 ***
 ## 6. Retos y Recomendaciones del grupo de trabajo
 
+Durante la configuración de la red, nos encontramos con algunos retos que demandaron atención detallada. La implementación precisa de SNMP para restringir el acceso exclusivamente a la VLAN Internal fue un proceso que requirió cuidado y comprensión de los requisitos de seguridad. Asegurar que solo los dispositivos de esta VLAN tuvieran acceso a la gestión SNMP implicó ajustes finos en las comunidades SNMP y la aplicación de listas de acceso (ACLs).
+
+La introducción de una VPN para establecer una comunicación segura entre las Intranets también presentó sus propios desafíos. Configurar correctamente los parámetros de IPsec y gestionar claves compartidas demandó una atención especial para garantizar la confidencialidad y la integridad de los datos. La interoperabilidad entre los dispositivos y la prevención de posibles conflictos de configuración fueron aspectos clave a tener en cuenta.
+
+Sin duda el reto más grande de la SDN fue la instalación y el entender cómo se usan las plataformas y como configurarlas. La documentación dentro del tema es escasa y la instalación es extremadamente confusa. Sin embargo, después de mucha investigación se logró el funcionamiento básico del Virtual Machine y de una topología empresarial simple. Por otro lado, hubo un sinfin del problemas para ejecutar los programas, en particular el inicio de VirtualBox, causó muchos conflictos que frenaron en sobremanera el avance del proyecto.
+
 ***
 ## 7. Conclusiones
 
