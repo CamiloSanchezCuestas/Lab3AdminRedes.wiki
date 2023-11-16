@@ -328,7 +328,7 @@ A continuación se muestra un ejemplo de como se configuro SNMP en la red de ESP
 
 2. Se crea el access list para la red que queremos dejar que acceda por el protocolo SNMP:
 
-![FOTO 2](https://github.com/CamiloSanchezCuestas/PrimerLab/blob/a928f9a54c09ecc0d3cdc222092ec503c2e7a5e4/IMG2salaredes.jpg)
+![FOTO 2](https://github.com/CamiloSanchezCuestas/Lab3AdminRedes/blob/d2dce914af20367fdf7196957ec83242151bb329/2.jpeg)
 
 3. Se une el access list con el protocolo SNMP para su funcionamiento con la siguiente linea:
 
